@@ -1,0 +1,15 @@
+{
+  "tools": [
+    {
+      "name": "getPrayerTimes",
+      "description": "Ambil waktu solat harian dari JAKIM eSolat API",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "zone": { "type": "string" }
+        },
+        "required": ["zone"]
+      }
+    }
+  ]
+}
